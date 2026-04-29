@@ -1,0 +1,6 @@
+{
+  "name": "SafeVault",
+  "description": "A secure digital ledger for physical safes with denomination tracking and persistent history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
